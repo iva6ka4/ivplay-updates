@@ -6,13 +6,15 @@
 
 | Устройство | Файл | Как ставить |
 |---|---|---|
-| Яндекс ТВ, Модуль, ТВ Станция | [android.apk](install/ivashka-play-0.8.1-android.apk) | через аккаунт Яндекса или с флешки |
-| Другие Android TV | [android.apk](install/ivashka-play-0.8.1-android.apk) | скрипт или флешка |
+| Яндекс ТВ, Модуль, ТВ Станция | [android.apk](install/ivashka-play-0.10.0-android.apk) | через аккаунт Яндекса или с флешки |
+| Другие Android TV | [android.apk](install/ivashka-play-0.10.0-android.apk) | скрипт или флешка |
 | Samsung 2017–2020 | [tizen4.wgt](install/ivashka-play-0.8.1-tizen4.wgt) | скрипт |
 | Samsung 2021–2022 | [tizen6.wgt](install/ivashka-play-0.8.1-tizen6.wgt) | скрипт |
 | Samsung 2023 и новее | — | не встанет, нужен сертификат Samsung |
 
 Чтобы скачать файл, откройте его по ссылке и нажмите **Download raw file** (значок со стрелкой вниз).
+
+Подробная инструкция для Android TV и Яндекс ТВ: [ANDROID-TV.md](install/ANDROID-TV.md).
 
 ## Яндекс ТВ
 
