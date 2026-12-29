@@ -1,10 +1,11 @@
 {
- "version": "0.7.0",
- "file": "ivplay-0.7.0.json",
- "size": 846787,
+ "version": "0.8.1",
+ "file": "ivplay-0.8.1.json",
+ "size": 880252,
  "shell": 1,
- "signature": "Scbm0ve+O3KyamMLX+Rg9Xy04ehQcIln/2wokkP2GEGEaNHDlPB7xzJH7ArQ6NxK1ptTe+Ay+C0/0KnHp/UVBQ==",
+ "signature": "StVrUCHIqc7Ac4gupGGp0TpsVeyx4k9b7WJEb+0PlbWfPBnfS1IZzXPaW1XG7UAbDXcPOI2P1+CGWvh5zIPTCQ==",
  "notes": [
-  "Проверка версии и обновление прямо из приложения"
+  "Для Android TV и Яндекс ТВ: VPN внутри приложения, настройки из INCY по QR",
+  "На Samsung изменений нет"
  ]
 }
