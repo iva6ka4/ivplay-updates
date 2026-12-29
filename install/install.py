@@ -6,7 +6,8 @@
     python3 install.py --check        только показать, что найдено
     python3 install.py --yandex       Яндекс ТВ: открыть страницу загрузки и показать файл
 
-Компьютер и телевизор должны быть в одной сети. Нужен Python 3.8 или новее, больше ничего ставить не надо.
+Компьютер и телевизор должны быть в одной сети. Нужен Python 3.8 или новее;
+в Windows его скачает install-windows.bat.
 """
 import glob
 import io
@@ -78,7 +79,8 @@ def samsung(ip):
         return None
     if 'modelName' not in d:
         return None
-    return {'ip': ip, 'kind': 'samsung', 'name': 'Samsung ' + d['modelName'], 'dev': str(d.get('developerMode', '')) == '1', 'host': d.get('developerIP', '')}
+    title = 'Samsung %s («%s»)' % (d['modelName'], d.get('name', '').strip()) if d.get('name') else 'Samsung ' + d['modelName']
+    return {'ip': ip, 'kind': 'samsung', 'name': title, 'dev': str(d.get('developerMode', '')) == '1', 'host': d.get('developerIP', '')}
 
 
 def android(ip):
@@ -269,8 +271,10 @@ def main():
     if '--check' in flags:
         return
     pick = 1
-    if len(devices) > 1:
-        answer = input('\nНомер устройства: ').strip()
+    if not where:                              # адрес не назван: без подтверждения ничего не ставим, даже если устройство одно
+        answer = input('\nНа какое устройство ставить? Введите номер, Enter — выйти: ').strip()
+        if not answer:
+            return
         if not answer.isdigit() or not 1 <= int(answer) <= len(devices):
             sys.exit('Нет такого номера.')
         pick = int(answer)
