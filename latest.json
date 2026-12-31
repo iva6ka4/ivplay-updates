@@ -1,10 +1,10 @@
 {
- "version": "0.16.4",
- "file": "ivplay-0.16.4.json",
- "size": 2121968,
+ "version": "0.17.3",
+ "file": "ivplay-0.17.3.json",
+ "size": 2149808,
  "shell": 1,
- "signature": "SawAbYJa6ZSb31EjCs08z8y4hSopU52VKo2I9YXery0O/rwVoR703Q3wTO4U87EaLCPShQgJiIbOtnwv3sblBg==",
+ "signature": "tlLqtSk9P4qXQP7tVgkAfWZ+pHnUPWoYydNYiCjUnKaRn1MZMzIqTEfDw5ALRBEcO3lKjHpjZ6y3PnnCgBo+Bw==",
  "notes": [
-  "Похожие фильмы и сериалы в карточке"
+  "Сериалы: пропуск заставки, следующая серия на титрах, метка «Новая серия»"
  ]
 }

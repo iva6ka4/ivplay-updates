@@ -1,6 +1,17 @@
 {
  "versions": [
   {
+   "version": "0.17.3",
+   "file": "ivplay-0.17.3.json",
+   "size": 2149808,
+   "shell": 1,
+   "signature": "tlLqtSk9P4qXQP7tVgkAfWZ+pHnUPWoYydNYiCjUnKaRn1MZMzIqTEfDw5ALRBEcO3lKjHpjZ6y3PnnCgBo+Bw==",
+   "notes": [
+    "Сериалы: пропуск заставки, следующая серия на титрах, метка «Новая серия»"
+   ],
+   "date": "31.12.2026"
+  },
+  {
    "version": "0.16.4",
    "file": "ivplay-0.16.4.json",
    "size": 2121968,
@@ -43,19 +54,6 @@
    "notes": [
     "Оценка Кинопоиска на обложках и в карточке фильма",
     "YouTube: второй способ получить видео, если первый отказал"
-   ],
-   "date": "31.12.2026"
-  },
-  {
-   "version": "0.15.3",
-   "file": "ivplay-0.15.3.json",
-   "size": 1795666,
-   "shell": 1,
-   "signature": "bxP0oR9AfTHt3BVeToK5h4rnTRZAWRZWI/NccujH9yAIG2EKwGufNmB3zECr7mg6+uERl688t1wBx7uBdjU4Cw==",
-   "notes": [
-    "Яндекс Музыка: полные треки с подпиской Плюс, тексты в такт, «Моя волна»",
-    "YouTube с вашим аккаунтом: подписки, история, пропуск рекламы, вкладка «Музыка»",
-    "Обновление больше не зависит от старого ключа внутри приложения"
    ],
    "date": "31.12.2026"
   },
