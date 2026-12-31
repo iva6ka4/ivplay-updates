@@ -1,12 +1,11 @@
 {
- "version": "0.15.3",
- "file": "ivplay-0.15.3.json",
- "size": 1795666,
+ "version": "0.16.1",
+ "file": "ivplay-0.16.1.json",
+ "size": 2100150,
  "shell": 1,
- "signature": "bxP0oR9AfTHt3BVeToK5h4rnTRZAWRZWI/NccujH9yAIG2EKwGufNmB3zECr7mg6+uERl688t1wBx7uBdjU4Cw==",
+ "signature": "V3LfNjEshfXegdNTBwYDFqg20DuPRbcL9sKTlPQ7ppTBFJA4AjMnmdttqx40i2zsCOQRm2k3F9tI2pX75jIVBA==",
  "notes": [
-  "Яндекс Музыка: полные треки с подпиской Плюс, тексты в такт, «Моя волна»",
-  "YouTube с вашим аккаунтом: подписки, история, пропуск рекламы, вкладка «Музыка»",
-  "Обновление больше не зависит от старого ключа внутри приложения"
+  "Оценка Кинопоиска на обложках и в карточке фильма",
+  "YouTube: второй способ получить видео, если первый отказал"
  ]
 }

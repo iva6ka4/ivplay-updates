@@ -1,6 +1,18 @@
 {
  "versions": [
   {
+   "version": "0.16.1",
+   "file": "ivplay-0.16.1.json",
+   "size": 2100150,
+   "shell": 1,
+   "signature": "V3LfNjEshfXegdNTBwYDFqg20DuPRbcL9sKTlPQ7ppTBFJA4AjMnmdttqx40i2zsCOQRm2k3F9tI2pX75jIVBA==",
+   "notes": [
+    "Оценка Кинопоиска на обложках и в карточке фильма",
+    "YouTube: второй способ получить видео, если первый отказал"
+   ],
+   "date": "31.12.2026"
+  },
+  {
    "version": "0.15.3",
    "file": "ivplay-0.15.3.json",
    "size": 1795666,
