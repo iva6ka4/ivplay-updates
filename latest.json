@@ -1,12 +1,12 @@
 {
- "version": "0.9.0",
- "file": "ivplay-0.9.0.json",
- "size": 964174,
+ "version": "0.15.3",
+ "file": "ivplay-0.15.3.json",
+ "size": 1795666,
  "shell": 1,
- "signature": "CInlKp7ZS6FBZsl6BrrlrZiGh4FB8ZfcsJUhr+PmNP6CeyeAsh0CQi32mLBaH+vZCGRJIzQhOUuCcpwpEbwSCA==",
+ "signature": "bxP0oR9AfTHt3BVeToK5h4rnTRZAWRZWI/NccujH9yAIG2EKwGufNmB3zECr7mg6+uERl688t1wBx7uBdjU4Cw==",
  "notes": [
-  "Новый главный экран: погода, фильм дня и до четырёх недосмотренных",
-  "Место просмотра помнится у каждого фильма из истории",
-  "Можно вернуться на прежнюю версию: Настройки → Выбрать версию"
+  "Яндекс Музыка: полные треки с подпиской Плюс, тексты в такт, «Моя волна»",
+  "YouTube с вашим аккаунтом: подписки, история, пропуск рекламы, вкладка «Музыка»",
+  "Обновление больше не зависит от старого ключа внутри приложения"
  ]
 }
