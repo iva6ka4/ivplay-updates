@@ -1,11 +1,10 @@
 {
- "version": "0.16.1",
- "file": "ivplay-0.16.1.json",
- "size": 2100150,
+ "version": "0.16.2",
+ "file": "ivplay-0.16.2.json",
+ "size": 2114865,
  "shell": 1,
- "signature": "V3LfNjEshfXegdNTBwYDFqg20DuPRbcL9sKTlPQ7ppTBFJA4AjMnmdttqx40i2zsCOQRm2k3F9tI2pX75jIVBA==",
+ "signature": "PW9hByQ0k1mwXR910j6OfPF42QnujMdNYI5bVKjjnwm4SzOrD4gN5ILvGjLO+F+oEY4rQZT++hqd2RP1zb1iAg==",
  "notes": [
-  "Оценка Кинопоиска на обложках и в карточке фильма",
-  "YouTube: второй способ получить видео, если первый отказал"
+  "YouTube: 1440p и 4K в выборе качества"
  ]
 }

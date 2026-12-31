@@ -1,6 +1,17 @@
 {
  "versions": [
   {
+   "version": "0.16.2",
+   "file": "ivplay-0.16.2.json",
+   "size": 2114865,
+   "shell": 1,
+   "signature": "PW9hByQ0k1mwXR910j6OfPF42QnujMdNYI5bVKjjnwm4SzOrD4gN5ILvGjLO+F+oEY4rQZT++hqd2RP1zb1iAg==",
+   "notes": [
+    "YouTube: 1440p и 4K в выборе качества"
+   ],
+   "date": "31.12.2026"
+  },
+  {
    "version": "0.16.1",
    "file": "ivplay-0.16.1.json",
    "size": 2100150,
@@ -48,17 +59,6 @@
    "notes": [
     "Для Android TV и Яндекс ТВ: VPN внутри приложения, настройки из INCY по QR",
     "На Samsung изменений нет"
-   ],
-   "date": "29.12.2026"
-  },
-  {
-   "version": "0.7.0",
-   "file": "ivplay-0.7.0.json",
-   "size": 846787,
-   "shell": 1,
-   "signature": "Scbm0ve+O3KyamMLX+Rg9Xy04ehQcIln/2wokkP2GEGEaNHDlPB7xzJH7ArQ6NxK1ptTe+Ay+C0/0KnHp/UVBQ==",
-   "notes": [
-    "Проверка версии и обновление прямо из приложения"
    ],
    "date": "29.12.2026"
   }
