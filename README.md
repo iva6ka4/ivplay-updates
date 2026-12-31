@@ -11,13 +11,13 @@
 
 ## Какую версию ставить
 
-Последняя версия — **0.16.4**. Если приложение уже стоит, оно скачает её само. Для первой установки возьмите файл из таблицы.
+Последняя версия — **0.17.3**. Если приложение уже стоит, оно скачает её само. Для первой установки возьмите файл из таблицы.
 
 | Устройство | Файл | Как ставить |
 |---|---|---|
-| Яндекс ТВ, Модуль, ТВ Станция | [0.16.4, android.apk](https://github.com/iva6ka4/ivplay-updates/releases/download/v0.16.4/ivashka-play-0.16.4-android.apk) | [через аккаунт Яндекса или с флешки](install/ANDROID-TV.md) |
-| Другие Android TV, Android 7.0 и новее | [0.16.4, android.apk](https://github.com/iva6ka4/ivplay-updates/releases/download/v0.16.4/ivashka-play-0.16.4-android.apk) | [с флешки или по сети](install/ANDROID-TV.md) |
-| Samsung 2017–2022 | [0.16.4, samsung-installer.zip](https://github.com/iva6ka4/ivplay-updates/releases/download/v0.16.4/ivashka-play-0.16.4-samsung-installer.zip) | [с компьютера](#samsung) |
+| Яндекс ТВ, Модуль, ТВ Станция | [0.17.3, android.apk](https://github.com/iva6ka4/ivplay-updates/releases/download/v0.17.3/ivashka-play-0.17.3-android.apk) | [через аккаунт Яндекса или с флешки](install/ANDROID-TV.md) |
+| Другие Android TV, Android 7.0 и новее | [0.17.3, android.apk](https://github.com/iva6ka4/ivplay-updates/releases/download/v0.17.3/ivashka-play-0.17.3-android.apk) | [с флешки или по сети](install/ANDROID-TV.md) |
+| Samsung 2017–2022 | [0.17.3, samsung-installer.zip](https://github.com/iva6ka4/ivplay-updates/releases/download/v0.17.3/ivashka-play-0.17.3-samsung-installer.zip) | [с компьютера](#samsung) |
 | Samsung 2023 и новее | — | не встанет, нужен сертификат Samsung |
 
 Хотите, чтобы можно было вернуться на стабильную 0.9.0, — начните с [файлов 0.9.0](https://github.com/iva6ka4/ivplay-updates/releases/tag/v0.9.0). Ниже версии, поставленной файлом, приложение не опускается. На Android вход в YouTube с этими файлами работать не будет.
@@ -50,7 +50,7 @@
 
 ## Приложение не обновляется
 
-- Версии 0.7.0–0.8.1, поставленные файлом, сами не обновятся: их доступ отозван. Поставьте 0.16.4 поверх, история сохранится.
+- Версии 0.7.0–0.8.1, поставленные файлом, сами не обновятся: их доступ отозван. Поставьте 0.17.3 поверх, история сохранится.
 - На остальных откройте «Настройки» → «Проверить обновление» и перезапустите приложение.
 
 ## На чём проверено
