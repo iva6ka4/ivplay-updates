@@ -1,11 +1,10 @@
 {
- "version": "0.16.3",
- "file": "ivplay-0.16.3.json",
- "size": 2115079,
+ "version": "0.16.4",
+ "file": "ivplay-0.16.4.json",
+ "size": 2121968,
  "shell": 1,
- "signature": "XVWBL0rPwyVmcjU4s4gQWN4XhUoIg6/RuvARJwjm0bR8WLCjI2mxTwa9q41Myz55PCDnQ7YWBZVj6LSFODMaCw==",
+ "signature": "SawAbYJa6ZSb31EjCs08z8y4hSopU52VKo2I9YXery0O/rwVoR703Q3wTO4U87EaLCPShQgJiIbOtnwv3sblBg==",
  "notes": [
-  "Исправлено: у фильма без оценки Кинопоиска показывалась оценка предыдущего",
-  "YouTube: 1440p и 4K в выборе качества"
+  "Похожие фильмы и сериалы в карточке"
  ]
 }

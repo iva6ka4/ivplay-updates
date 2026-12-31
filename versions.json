@@ -1,6 +1,17 @@
 {
  "versions": [
   {
+   "version": "0.16.4",
+   "file": "ivplay-0.16.4.json",
+   "size": 2121968,
+   "shell": 1,
+   "signature": "SawAbYJa6ZSb31EjCs08z8y4hSopU52VKo2I9YXery0O/rwVoR703Q3wTO4U87EaLCPShQgJiIbOtnwv3sblBg==",
+   "notes": [
+    "Похожие фильмы и сериалы в карточке"
+   ],
+   "date": "31.12.2026"
+  },
+  {
    "version": "0.16.3",
    "file": "ivplay-0.16.3.json",
    "size": 2115079,
