@@ -1,6 +1,18 @@
 {
  "versions": [
   {
+   "version": "0.19.4",
+   "file": "ivplay-0.19.4.json",
+   "size": 2315200,
+   "shell": 1,
+   "signature": "G02iCOoT1cDQFNOAdWQLyH3+/Wvyk5Q577Ctd+1UxRzTN6w/Ssfs7r1hibA2RLGBnGwU2RehVd6cVvKzggEEBA==",
+   "notes": [
+    "Перемотка голосом: говорит, на сколько сдвинула и где вы сейчас",
+    "Понимает «на семнадцать минут», «на сорок пятую минуту», «в конец»"
+   ],
+   "date": "01.01.2027"
+  },
+  {
    "version": "0.19.2",
    "file": "ivplay-0.19.2.json",
    "size": 2311017,
@@ -44,18 +56,6 @@
    "signature": "SawAbYJa6ZSb31EjCs08z8y4hSopU52VKo2I9YXery0O/rwVoR703Q3wTO4U87EaLCPShQgJiIbOtnwv3sblBg==",
    "notes": [
     "Похожие фильмы и сериалы в карточке"
-   ],
-   "date": "31.12.2026"
-  },
-  {
-   "version": "0.16.3",
-   "file": "ivplay-0.16.3.json",
-   "size": 2115079,
-   "shell": 1,
-   "signature": "XVWBL0rPwyVmcjU4s4gQWN4XhUoIg6/RuvARJwjm0bR8WLCjI2mxTwa9q41Myz55PCDnQ7YWBZVj6LSFODMaCw==",
-   "notes": [
-    "Исправлено: у фильма без оценки Кинопоиска показывалась оценка предыдущего",
-    "YouTube: 1440p и 4K в выборе качества"
    ],
    "date": "31.12.2026"
   },

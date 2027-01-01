@@ -1,11 +1,11 @@
 {
- "version": "0.19.2",
- "file": "ivplay-0.19.2.json",
- "size": 2311017,
+ "version": "0.19.4",
+ "file": "ivplay-0.19.4.json",
+ "size": 2315200,
  "shell": 1,
- "signature": "4t+KkmCsg+WunoCqYVMlrY8mg5mI8JhpOyOWfqHZcWwnFBYBwMfQZ3qBbIwvgIwuLKbLbFwH2W8IJ/Gvsc93Bw==",
+ "signature": "G02iCOoT1cDQFNOAdWQLyH3+/Wvyk5Q577Ctd+1UxRzTN6w/Ssfs7r1hibA2RLGBnGwU2RehVd6cVvKzggEEBA==",
  "notes": [
-  "Джарвис подключается одной кнопкой: «Разрешить» на экране",
-  "Приложение быстрее находит Станцию в домашней сети"
+  "Перемотка голосом: говорит, на сколько сдвинула и где вы сейчас",
+  "Понимает «на семнадцать минут», «на сорок пятую минуту», «в конец»"
  ]
 }
