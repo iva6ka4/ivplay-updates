@@ -1,6 +1,18 @@
 {
  "versions": [
   {
+   "version": "0.19.5",
+   "file": "ivplay-0.19.5.json",
+   "size": 2318979,
+   "shell": 1,
+   "signature": "CdoYHlD/uP6AxeGE71BSwIQPvvY45ylPJcIWV7EKCgj6ddCFBcdTxlW6VNa+Dk0hE9VD8LIInbAmv6eSUYMuCw==",
+   "notes": [
+    "«Продолжи сериал Локи» включает именно его, с вашего места",
+    "Если фильма у источника нет, Джарвис и Алиса так и скажут"
+   ],
+   "date": "01.01.2027"
+  },
+  {
    "version": "0.19.4",
    "file": "ivplay-0.19.4.json",
    "size": 2315200,
@@ -45,17 +57,6 @@
    "signature": "tlLqtSk9P4qXQP7tVgkAfWZ+pHnUPWoYydNYiCjUnKaRn1MZMzIqTEfDw5ALRBEcO3lKjHpjZ6y3PnnCgBo+Bw==",
    "notes": [
     "Сериалы: пропуск заставки, следующая серия на титрах, метка «Новая серия»"
-   ],
-   "date": "31.12.2026"
-  },
-  {
-   "version": "0.16.4",
-   "file": "ivplay-0.16.4.json",
-   "size": 2121968,
-   "shell": 1,
-   "signature": "SawAbYJa6ZSb31EjCs08z8y4hSopU52VKo2I9YXery0O/rwVoR703Q3wTO4U87EaLCPShQgJiIbOtnwv3sblBg==",
-   "notes": [
-    "Похожие фильмы и сериалы в карточке"
    ],
    "date": "31.12.2026"
   },

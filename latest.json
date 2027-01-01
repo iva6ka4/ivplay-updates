@@ -1,11 +1,11 @@
 {
- "version": "0.19.4",
- "file": "ivplay-0.19.4.json",
- "size": 2315200,
+ "version": "0.19.5",
+ "file": "ivplay-0.19.5.json",
+ "size": 2318979,
  "shell": 1,
- "signature": "G02iCOoT1cDQFNOAdWQLyH3+/Wvyk5Q577Ctd+1UxRzTN6w/Ssfs7r1hibA2RLGBnGwU2RehVd6cVvKzggEEBA==",
+ "signature": "CdoYHlD/uP6AxeGE71BSwIQPvvY45ylPJcIWV7EKCgj6ddCFBcdTxlW6VNa+Dk0hE9VD8LIInbAmv6eSUYMuCw==",
  "notes": [
-  "Перемотка голосом: говорит, на сколько сдвинула и где вы сейчас",
-  "Понимает «на семнадцать минут», «на сорок пятую минуту», «в конец»"
+  "«Продолжи сериал Локи» включает именно его, с вашего места",
+  "Если фильма у источника нет, Джарвис и Алиса так и скажут"
  ]
 }
