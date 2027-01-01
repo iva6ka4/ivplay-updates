@@ -1,6 +1,18 @@
 {
  "versions": [
   {
+   "version": "0.19.2",
+   "file": "ivplay-0.19.2.json",
+   "size": 2311017,
+   "shell": 1,
+   "signature": "4t+KkmCsg+WunoCqYVMlrY8mg5mI8JhpOyOWfqHZcWwnFBYBwMfQZ3qBbIwvgIwuLKbLbFwH2W8IJ/Gvsc93Bw==",
+   "notes": [
+    "Джарвис подключается одной кнопкой: «Разрешить» на экране",
+    "Приложение быстрее находит Станцию в домашней сети"
+   ],
+   "date": "01.01.2027"
+  },
+  {
    "version": "0.19.1",
    "file": "ivplay-0.19.1.json",
    "size": 2309635,
@@ -43,17 +55,6 @@
    "signature": "XVWBL0rPwyVmcjU4s4gQWN4XhUoIg6/RuvARJwjm0bR8WLCjI2mxTwa9q41Myz55PCDnQ7YWBZVj6LSFODMaCw==",
    "notes": [
     "Исправлено: у фильма без оценки Кинопоиска показывалась оценка предыдущего",
-    "YouTube: 1440p и 4K в выборе качества"
-   ],
-   "date": "31.12.2026"
-  },
-  {
-   "version": "0.16.2",
-   "file": "ivplay-0.16.2.json",
-   "size": 2114865,
-   "shell": 1,
-   "signature": "PW9hByQ0k1mwXR910j6OfPF42QnujMdNYI5bVKjjnwm4SzOrD4gN5ILvGjLO+F+oEY4rQZT++hqd2RP1zb1iAg==",
-   "notes": [
     "YouTube: 1440p и 4K в выборе качества"
    ],
    "date": "31.12.2026"

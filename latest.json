@@ -1,12 +1,11 @@
 {
- "version": "0.19.1",
- "file": "ivplay-0.19.1.json",
- "size": 2309635,
+ "version": "0.19.2",
+ "file": "ivplay-0.19.2.json",
+ "size": 2311017,
  "shell": 1,
- "signature": "9lF/MFviWg+tD8LrvzpV3rJDcw3S2vHAOVOfTUuNDeeBfBlDvzhEcjs8MkFr9h3UUwuzOi+MeTY5gFFX/y4eDg==",
+ "signature": "4t+KkmCsg+WunoCqYVMlrY8mg5mI8JhpOyOWfqHZcWwnFBYBwMfQZ3qBbIwvgIwuLKbLbFwH2W8IJ/Gvsc93Bw==",
  "notes": [
-  "Джарвис управляет телевизором и показывает на нём ответы",
-  "Музыка между телефоном, Станцией и телевизором",
-  "Актёры и трейлеры в карточке фильма"
+  "Джарвис подключается одной кнопкой: «Разрешить» на экране",
+  "Приложение быстрее находит Станцию в домашней сети"
  ]
 }
