@@ -12,16 +12,16 @@
 
 ## Какую версию ставить
 
-Последняя версия — **0.19.2**. Если приложение уже стоит, оно скачает её само. Для первой установки возьмите файл из таблицы.
+Последняя версия — **0.19.4**. Если приложение уже стоит, оно скачает её само. Для первой установки возьмите файл из таблицы.
 
 | Устройство | Файл | Как ставить |
 |---|---|---|
-| Яндекс ТВ, Модуль, ТВ Станция | [0.19.2, android.apk](https://github.com/iva6ka4/ivplay-updates/releases/download/v0.19.2/ivashka-play-0.19.2-android.apk) | [через аккаунт Яндекса или с флешки](install/ANDROID-TV.md) |
-| Другие Android TV, Android 7.0 и новее | [0.19.2, android.apk](https://github.com/iva6ka4/ivplay-updates/releases/download/v0.19.2/ivashka-play-0.19.2-android.apk) | [с флешки или по сети](install/ANDROID-TV.md) |
-| Samsung 2017–2022 | [0.19.2, samsung-installer.zip](https://github.com/iva6ka4/ivplay-updates/releases/download/v0.19.2/ivashka-play-0.19.2-samsung-installer.zip) | [с компьютера](#samsung) |
+| Яндекс ТВ, Модуль, ТВ Станция | [0.19.4, android.apk](https://github.com/iva6ka4/ivplay-updates/releases/download/v0.19.4/ivashka-play-0.19.4-android.apk) | [через аккаунт Яндекса или с флешки](install/ANDROID-TV.md) |
+| Другие Android TV, Android 7.0 и новее | [0.19.4, android.apk](https://github.com/iva6ka4/ivplay-updates/releases/download/v0.19.4/ivashka-play-0.19.4-android.apk) | [с флешки или по сети](install/ANDROID-TV.md) |
+| Samsung 2017–2022 | [0.19.4, samsung-installer.zip](https://github.com/iva6ka4/ivplay-updates/releases/download/v0.19.4/ivashka-play-0.19.4-samsung-installer.zip) | [с компьютера](#samsung) |
 | Samsung 2023 и новее | — | не встанет, нужен сертификат Samsung |
 
-**Samsung: берите 0.19.2 или 0.9.0.** С 1 января 2027 года телевизоры не принимают остальные файлы, у них закончился сертификат. Если файл 0.9.0 вы скачали раньше, скачайте заново.
+**Samsung: берите 0.19.4 или 0.9.0.** С 1 января 2027 года телевизоры не принимают остальные файлы, у них закончился сертификат. Если файл 0.9.0 вы скачали раньше, скачайте заново.
 
 Хотите, чтобы можно было вернуться на стабильную 0.9.0, — начните с [файлов 0.9.0](https://github.com/iva6ka4/ivplay-updates/releases/tag/v0.9.0). Ниже версии, поставленной файлом, приложение не опускается. На Android вход в YouTube с этими файлами работать не будет.
 
@@ -57,7 +57,7 @@
 
 ## Приложение не обновляется
 
-- Версии 0.7.0–0.8.1, поставленные файлом, сами не обновятся: их доступ отозван. Поставьте 0.19.2 поверх, история сохранится.
+- Версии 0.7.0–0.8.1, поставленные файлом, сами не обновятся: их доступ отозван. Поставьте 0.19.4 поверх, история сохранится.
 - На остальных откройте «Настройки» → «Проверить обновление» и перезапустите приложение.
 
 ## На чём проверено
