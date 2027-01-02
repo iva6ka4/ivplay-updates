@@ -200,7 +200,7 @@ YaJarvis 0.11.9 и старше показывает в каталоге тол�
 **На компьютере.** В Windows откройте «Командную строку», не PowerShell. Вместо `192.168.1.50` подставьте адрес колонки:
 
 ```
-curl -fLO https://github.com/iva6ka4/ivplay-updates/releases/download/v0.20.1/tv-link-arm64.tar.gz
+curl -fLO https://github.com/iva6ka4/ivplay-updates/releases/download/v0.20.2/tv-link-arm64.tar.gz
 ssh -p 2222 root@192.168.1.50 "cat > /tmp/tvl.tar.gz" < tv-link-arm64.tar.gz
 ssh -p 2222 root@192.168.1.50
 ```
