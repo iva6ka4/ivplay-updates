@@ -1,11 +1,12 @@
 {
- "version": "0.20.3",
- "file": "ivplay-0.20.3.json",
- "size": 2371268,
+ "version": "0.21.0",
+ "file": "ivplay-0.21.0.json",
+ "size": 2435794,
  "shell": 1,
- "signature": "bKDMrXPSykUuJ5jhesqWmJcp5PJkMiO3e6KN7X8w0ANquvUYbLGyOmkmuYfMRamBOtwIdYbUDlqhtXk0VpDHDg==",
+ "signature": "6y8a3HscZG/bqAAxKOZWDLaTZfHfp95cfwthG43ZnMCW3Gpwv5OLm5aPNYBjc3VgB1TNwRXGXRBr5nG+G8EMDQ==",
  "notes": [
-  "Имена, роли и биографии актёров — по-русски",
-  "На паузе нажмите «вверх»: кто в кадре и фильмы актёра"
+  "Кадр при перемотке: видно, куда попадёте",
+  "«Что сказали?»: фраза ещё раз, с субтитрами",
+  "Музыка из фильма: список песен, любую можно включить"
  ]
 }
