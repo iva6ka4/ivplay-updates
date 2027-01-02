@@ -1,6 +1,18 @@
 {
  "versions": [
   {
+   "version": "0.20.3",
+   "file": "ivplay-0.20.3.json",
+   "size": 2371268,
+   "shell": 1,
+   "signature": "bKDMrXPSykUuJ5jhesqWmJcp5PJkMiO3e6KN7X8w0ANquvUYbLGyOmkmuYfMRamBOtwIdYbUDlqhtXk0VpDHDg==",
+   "notes": [
+    "Имена, роли и биографии актёров — по-русски",
+    "На паузе нажмите «вверх»: кто в кадре и фильмы актёра"
+   ],
+   "date": "02.01.2027"
+  },
+  {
    "version": "0.20.2",
    "file": "ivplay-0.20.2.json",
    "size": 2366145,
@@ -45,18 +57,6 @@
    "notes": [
     "Перемотка голосом: говорит, на сколько сдвинула и где вы сейчас",
     "Понимает «на семнадцать минут», «на сорок пятую минуту», «в конец»"
-   ],
-   "date": "01.01.2027"
-  },
-  {
-   "version": "0.19.2",
-   "file": "ivplay-0.19.2.json",
-   "size": 2311017,
-   "shell": 1,
-   "signature": "4t+KkmCsg+WunoCqYVMlrY8mg5mI8JhpOyOWfqHZcWwnFBYBwMfQZ3qBbIwvgIwuLKbLbFwH2W8IJ/Gvsc93Bw==",
-   "notes": [
-    "Джарвис подключается одной кнопкой: «Разрешить» на экране",
-    "Приложение быстрее находит Станцию в домашней сети"
    ],
    "date": "01.01.2027"
   },

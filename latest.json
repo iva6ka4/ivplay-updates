@@ -1,11 +1,11 @@
 {
- "version": "0.20.2",
- "file": "ivplay-0.20.2.json",
- "size": 2366145,
+ "version": "0.20.3",
+ "file": "ivplay-0.20.3.json",
+ "size": 2371268,
  "shell": 1,
- "signature": "Re6zX3XnhCcUEJi45hPClRx1IUbgyORO7dF4s5r8VZyyu66vav1ZCQM3Ebm/iwOd18FLSpb6W3VJOoxPcZtMDw==",
+ "signature": "bKDMrXPSykUuJ5jhesqWmJcp5PJkMiO3e6KN7X8w0ANquvUYbLGyOmkmuYfMRamBOtwIdYbUDlqhtXk0VpDHDg==",
  "notes": [
-  "На паузе под биографией актёра — его фильмы",
-  "Страница актёра и «Кто в кадре»: на паузе нажмите «вверх»"
+  "Имена, роли и биографии актёров — по-русски",
+  "На паузе нажмите «вверх»: кто в кадре и фильмы актёра"
  ]
 }
