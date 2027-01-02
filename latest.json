@@ -1,12 +1,12 @@
 {
- "version": "0.21.0",
- "file": "ivplay-0.21.0.json",
- "size": 2435794,
+ "version": "0.22.0",
+ "file": "ivplay-0.22.0.json",
+ "size": 2449711,
  "shell": 1,
- "signature": "6y8a3HscZG/bqAAxKOZWDLaTZfHfp95cfwthG43ZnMCW3Gpwv5OLm5aPNYBjc3VgB1TNwRXGXRBr5nG+G8EMDQ==",
+ "signature": "IyUyYdHiPKueOn/hrQwfA5AGhcHRFyRrI8LwRkXAFRf2Lh5x5fa5e0W2uxkLRcsKdGT8dsWyQB+Nyi45sAQsCQ==",
  "notes": [
-  "Кадр при перемотке: видно, куда попадёте",
-  "«Что сказали?»: фраза ещё раз, с субтитрами",
-  "Музыка из фильма: список песен, любую можно включить"
+  "Праздничное оформление: включается и заканчивается само",
+  "Сейчас — новогоднее: снег, гирлянда и ёлка",
+  "Выключить: «Настройки» → «Праздничное оформление»"
  ]
 }

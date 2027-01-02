@@ -1,6 +1,19 @@
 {
  "versions": [
   {
+   "version": "0.22.0",
+   "file": "ivplay-0.22.0.json",
+   "size": 2449711,
+   "shell": 1,
+   "signature": "IyUyYdHiPKueOn/hrQwfA5AGhcHRFyRrI8LwRkXAFRf2Lh5x5fa5e0W2uxkLRcsKdGT8dsWyQB+Nyi45sAQsCQ==",
+   "notes": [
+    "Праздничное оформление: включается и заканчивается само",
+    "Сейчас — новогоднее: снег, гирлянда и ёлка",
+    "Выключить: «Настройки» → «Праздничное оформление»"
+   ],
+   "date": "02.01.2027"
+  },
+  {
    "version": "0.21.0",
    "file": "ivplay-0.21.0.json",
    "size": 2435794,
@@ -46,18 +59,6 @@
    "notes": [
     "Страница актёра: биография и вся фильмография",
     "На паузе нажмите «вверх» — покажем, кто в кадре"
-   ],
-   "date": "01.01.2027"
-  },
-  {
-   "version": "0.19.5",
-   "file": "ivplay-0.19.5.json",
-   "size": 2318979,
-   "shell": 1,
-   "signature": "CdoYHlD/uP6AxeGE71BSwIQPvvY45ylPJcIWV7EKCgj6ddCFBcdTxlW6VNa+Dk0hE9VD8LIInbAmv6eSUYMuCw==",
-   "notes": [
-    "«Продолжи сериал Локи» включает именно его, с вашего места",
-    "Если фильма у источника нет, Джарвис и Алиса так и скажут"
    ],
    "date": "01.01.2027"
   },
